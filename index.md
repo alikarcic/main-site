@@ -12,10 +12,10 @@ To investigate these questions, my research relies on a wide array of quantitati
 You can view my updated CV [here](files/CV_Academic.pdf).
 
 - [Blog](https://alikarcic.github.io/main-site/#blog)
-- [Working Papers](https://alikarcic.github.io/main-site/#working-papers)  
+- [Papers](https://alikarcic.github.io/main-site/#papers)  
 - [Education](https://alikarcic.github.io/main-site/#education)
 - [Conferences and Workshops](https://alikarcic.github.io/main-site/#conferences-and-workshops)
-- [Work Experiences](https://alikarcic.github.io/main-site/#work-experiences)
+- [Work Experience](https://alikarcic.github.io/main-site/#work-experience)
 - [Teaching](https://alikarcic.github.io/main-site/#teaching)
 - [Data and Resources](https://alikarcic.github.io/main-site/#data-and-resources)
 
@@ -24,21 +24,22 @@ You can view my updated CV [here](files/CV_Academic.pdf).
 
 - [Understanding the Bosnian Election Results](/main-site/blog/understanding-the-bosnian-election-results/) — 5 October 2026
 
-## Working Papers
+## Papers
 
 - **Credible Prejudice? When and Why Mainstream Party Adoption of Far-Right Rhetoric Weakens Anti-Prejudice Norms (Political Behavior 2026 [Link](https://link.springer.com/article/10.1007/s11109-026-10201-3).)** Presented at DPSA 2024, EPSA 2025 and APSA 2025.
 
 - **When Do Mainstream Parties Talk Like the Far Right? Evidence from Parliamentary Speeches in Western Europe (Party Politics, R&R)** Presented at PolMeth 2025, EPSA 2025 and APSA 2025.
 
-- **Rhetoric First, Policy Later: Mainstream Party Strategy Before and After the Migrant Crisis** Presented at APSA 2025.
+- **From Symbols to Substance: Mainstream Party Responsiveness on Immigration (Working Paper)** Presented at APSA 2025.
   
-- **Meditation Improves Inter-Group Attitudes Through Emotional Channels** - Co-authored with Nicholas Haas and Julian Schuessler.
+- **Meditation Increases Expressions of Joy and Shifts Democratic and Intergroup Attitudes (Under Review)** - Co-authored with Nicholas Haas and Julian Schuessler.
 
-- **Negativity, Emotion & (In)Congruence Between Eye-Tracking and Conjoint Results** - Co-authored with Nicholas Haas.
+- **More Than Meets the Eye: Information Processing in Conjoint Experiments (Working Paper)** - Co-authored with Nicholas Haas.
 
 ## Education
 
 - PhD Degree, Department of Political Science, Aarhus University, Denmark, 2023-2026
+    – PhD Thesis Headline: *“Mainstream Party Anti-Minority Rhetoric: Causes, Consequences and Countermeasures”*
 
 - Masters Degree, Department of Political Science, Aarhus University, Denmark, 2019-2022
     – Master Thesis Headline: *“The Duality of Religiosity”*
@@ -47,7 +48,9 @@ You can view my updated CV [here](files/CV_Academic.pdf).
   
 ## Conferences and Workshops
 
+- European Political Science Society Conference (EPSS), June 2026
 - ECPR Joint Sessions of Workshops, April 2026 
+- COMPTEX Conference, April 2025 (Invited)
 - American Political Science Association Conference (APSA), September 2025
 - European Political Science Association Conference (EPSA), June 2025  
 - Political Methodology Europe Conference, London School of Economics, April 2025  
@@ -58,24 +61,24 @@ You can view my updated CV [here](files/CV_Academic.pdf).
   
 ## Work Experience
 
-- Postdoctoral Researcher, Department of Political Science, Aarhus University, 2026-
+- Postdoctoral Researcher, Department of Political Science, Aarhus University, August 2026-Present
 
-- PhD Candidate, Department of Political Science, Aarhus University, 2023-2026
+- PhD Student, Department of Political Science, Aarhus University, 2023-2026
 
-- Research Assistant, Department of Political Science, Aarhus University, 2022-2023
+- Research Assistant, Department of Political Science, Aarhus University, January 2022 - August 2023
   
-- Student RA, Department of Political Science, Aarhus University 2020-2021
+- Student RA, Department of Political Science, Aarhus University, June 2020 - September 2020
 
 ## Teaching
 
-- MA Seminar, Department of Political Science, Aarhus University, 2024-2025
-  - Social Norms and Political Behavior: Causes and Consequences
+- MA-level course, Department of Political Science, Aarhus University, Fall 2025
+  – Social Norms and Political Behavior: Causes and Consequences
 
-- Teaching Assistant, Department of Political Science, Aarhus University, 2023-2024 
+- BA-level course, Department of Political Science, Aarhus University, Spring 2024
   – Policy Evaluation
   
-- Teaching Assistant, Department of Political Science, Aarhus University, 2018-2020 
-  – Politological Introductory Course
+- Teaching Assistant, Department of Political Science, Aarhus University, August 2018 - January 2020
+  – Politological Introductory Course (two separate occasions)
 
 ## Data and Resources
 - Understanding the Bosnian Election Results: [Link](/main-site/blog/understanding-the-bosnian-election-results/)
