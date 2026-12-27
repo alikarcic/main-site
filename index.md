@@ -23,7 +23,7 @@ You can view my updated CV [here](files/CV_Academic.pdf).
 
 - **Credible Prejudice? When and Why Mainstream Party Adoption of Far-Right Rhetoric Weakens Anti-Prejudice Norms (Political Behavior 2026 [Link](https://link.springer.com/article/10.1007/s11109-026-10201-3).)** Presented at DPSA 2024, EPSA 2025 and APSA 2025.
 
-- **When Do Mainstream Parties Talk Like the Far Right? Evidence from Parliamentary Speeches in Western Europe (Party Politics, R&R)** Presented at PolMeth 2025, EPSA 2025 and APSA 2025.
+- **When Do Mainstream Parties Talk Like the Far Right? Evidence from Parliamentary Speeches in Western Europe (Party Politics 2026 [Link](https://doi.org/10.1177/13540688261519632).)** Presented at PolMeth 2025, EPSA 2025 and APSA 2025.
 
 - **From Symbols to Substance: Mainstream Party Responsiveness on Immigration (Working Paper)** Presented at APSA 2025.
   
@@ -34,7 +34,7 @@ You can view my updated CV [here](files/CV_Academic.pdf).
 ## Education
 
 - PhD Degree, Department of Political Science, Aarhus University, Denmark, 2023-2026
-    – PhD Thesis Headline: *“Mainstream Party Anti-Minority Rhetoric: Causes, Consequences and Countermeasures”*
+    – PhD Thesis Headline: *“Mainstream Party Anti-Minority Rhetoric: Causes, Consequences and Countermeasures”* [Link](https://politica.dk/fileadmin/politica/Dokumenter/Afhandlinger/ali_karcic.pdf)
 
 - Masters Degree, Department of Political Science, Aarhus University, Denmark, 2019-2022
     – Master Thesis Headline: *“The Duality of Religiosity”*
